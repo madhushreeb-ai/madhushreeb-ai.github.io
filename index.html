@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madhushree B · Portfolio</title>
+<meta name="description" content="Madhushree B: M.Tech in Artificial Intelligence and Data Science at Alliance University, aspiring AI/ML Engineer, former Business Analyst.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap">
+<style>
+/* VOICE everyday-professional: a student's calling card, confident and calm
+   IDEA a data pipeline: raw data flows through stations and becomes insight, mirroring her path from analyst to AI engineer
+   PICTURE a large flowing network: data points on the left converge through model layers into one bright output node
+   COLOUR deep sea #0a2540 ground, sky #8fd3ff, white, signal pink #ff5c8a accent
+   TYPE Hanken Grotesk 300 very large for the name + Hanken Grotesk for text
+   LAYOUT laptop: name and intro across the top, network picture full-width beneath; phone: name, picture, links */
+:root{--bg:#0a2540;--deep:#071b30;--ink:#ffffff;--soft:#b9cde3;--sky:#8fd3ff;--pink:#ff5c8a;--line:rgba(143,211,255,.22);--card:rgba(255,255,255,.05)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;line-height:1.1;letter-spacing:-.02em;margin:0 0 28px;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(10,37,64,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:14px max(5vw,16px)}
+.logo{font-weight:700;color:#fff;text-decoration:none;font-size:18px}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--soft);text-decoration:none;font-size:15px;padding:6px 0}
+nav ul a:hover,nav ul a:focus-visible{color:#fff}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#top">Madhushree B</a>
+<ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<style>
+.hero{padding-bottom:0}
+.hero h1{font-size:clamp(52px,9vw,112px);font-weight:300;line-height:1;letter-spacing:-.03em;margin:0}
+.hero .role{font-size:clamp(20px,2.4vw,28px);color:var(--sky);margin:14px 0 0;font-weight:400}
+.hero .row{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.hero p.lead{color:var(--soft);margin:22px 0 0;max-width:36em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.pri{background:var(--pink);color:#fff}
+.btn.sec{border:1.5px solid var(--sky);color:var(--sky)}
+.btn:hover{filter:brightness(1.1)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.netbox{position:relative;height:clamp(240px,34vw,400px);margin-top:36px;border-top:1px solid var(--line);background:linear-gradient(180deg,var(--bg),var(--deep))}
+.netbox svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:14px;display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--soft)}
+.legend b{color:#fff;font-weight:600}
+@media(max-width:760px){.hero .row{grid-template-columns:minmax(0,1fr)}.legend{font-size:13px}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+<h1>Madhushree B</h1>
+<p class="role">AI &amp; Data Science · aspiring AI/ML Engineer</p>
+<div class="row">
+<div>
+<p class="lead">M.Tech student at Alliance University, Bengaluru. I spent a year turning business data into decisions as an analyst, and now I build machine learning and LLM systems. Looking for internships in AI/ML and Data Science.</p>
+<div class="ctas"><a class="btn pri" href="#contact">Get in touch</a><a class="btn sec" href="https://github.com/madhushreeb-ai">GitHub</a><a class="btn sec" href="https://www.linkedin.com/in/madhushree2001/">LinkedIn</a></div>
+</div>
+<div></div>
+</div>
+</div></header>
+<div class="netbox" aria-hidden="true"><svg id="net"></svg>
+<div class="legend"><span><b>Data</b> · analysis</span><span><b>Models</b> · machine learning</span><span><b>Insight</b> · decisions</span></div></div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px}
+.about p{margin:0 0 16px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border-radius:14px;overflow:hidden;align-self:start}
+.facts div{background:var(--bg);padding:20px}
+.facts b{display:block;font-size:clamp(26px,3vw,34px);font-weight:600;color:#fff;line-height:1.1}
+.facts span{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about"><div class="wrap">
+<h2>From dashboards to deep learning</h2>
+<div class="about">
+<div>
+<p>At Black &amp; White Business Solutions, a staffing and recruitment company, I owned the reporting lifecycle: gathering requirements, cleaning and validating data, and building dashboards in Excel and Zoho Analytics that leadership used to track pipeline health, closures and recruiter productivity.</p>
+<p>That work taught me to start from the business problem. My M.Tech in Artificial Intelligence and Data Science now gives me the tools to go further, with machine learning, foundation models and LLMs, intelligent decision support systems and high-performance computing.</p>
+</div>
+<div class="facts">
+<div><b>1 year</b><span>industry experience as a Business Analyst</span></div>
+<div><b>95%</b><span>accuracy on my Autism Spectrum Disorder ML analysis</span></div>
+<div><b>8.5</b><span>CGPA, B.E. Computer Science, MVJ College of Engineering</span></div>
+<div><b>2026–28</b><span>M.Tech, AI &amp; Data Science, Alliance University</span></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#projects{background:var(--deep)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.card svg{width:100%;height:120px;margin-bottom:16px}
+.card h3{font-size:21px;line-height:1.25;margin:0 0 6px;font-weight:600}
+.card .kind{font-size:14px;color:var(--sky);margin:0 0 12px}
+.card p{color:var(--soft);margin:0 0 16px;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:rgba(143,211,255,.12);color:var(--sky)}
+.card a.more{margin-top:16px;font-weight:600;text-decoration:none}
+.card a.more:hover{text-decoration:underline}
+</style>
+<section class="band" id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="cards">
+<article class="card">
+<svg viewBox="0 0 300 120" aria-hidden="true"><g fill="none" stroke="#8fd3ff" stroke-width="2"><path d="M20 60 C60 20 80 100 120 60 S180 20 220 60 260 100 280 60" opacity=".35"/><path d="M20 70 C60 40 90 110 130 70 S190 30 230 70 270 100 280 70"/></g><g fill="#ff5c8a"><circle cx="130" cy="70" r="7"/><circle cx="230" cy="70" r="5"/></g><g fill="#fff" opacity=".8"><rect x="30" y="92" width="10" height="16" rx="2"/><rect x="46" y="84" width="10" height="24" rx="2"/><rect x="62" y="74" width="10" height="34" rx="2"/></g></svg>
+<h3>DNA-Based Intelligent Decision Support System</h3>
+<p class="kind">M.Tech group project · my part: disease risk prediction</p>
+<p>An AI decision support system that predicts disease risk and supports personalised food and medication planning. I worked on the disease risk prediction module.</p>
+<div class="tags"><span>Machine learning</span><span>Decision support</span><span>Healthcare AI</span></div>
+</article>
+<article class="card">
+<svg viewBox="0 0 300 120" aria-hidden="true"><g id="dots"></g><path d="M40 105 L270 15" stroke="#ff5c8a" stroke-width="2.5" stroke-dasharray="6 6"/></svg>
+<h3>Autism Spectrum Disorder: ML Analysis</h3>
+<p class="kind">Academic project</p>
+<p>Applied machine learning to heterogeneous datasets to identify patterns related to Autism Spectrum Disorder, reaching 95% accuracy.</p>
+<div class="tags"><span>Python</span><span>Scikit-Learn</span><span>Pandas</span><span>Classification</span></div>
+</article>
+<article class="card">
+<svg viewBox="0 0 300 120" aria-hidden="true"><g id="grid"></g></svg>
+<h3>Hybrid MPI + OpenMP Image Processing</h3>
+<p class="kind">High Performance Computing · C</p>
+<p>Parallel brightness adjustment of a grayscale image using MPI processes and OpenMP threads, with sequential, OpenMP-only, MPI-only and hybrid runs compared for performance.</p>
+<div class="tags"><span>C</span><span>MPI</span><span>OpenMP</span><span>Parallel computing</span></div>
+<a class="more" href="https://github.com/madhushreeb-ai/hybrid-mpi-openmp-image-processing">View code on GitHub →</a>
+</article>
+</div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 40px}
+.skills h3{font-size:16px;color:var(--sky);margin:0 0 10px;font-weight:600}
+.skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:15px}
+</style>
+<section class="band" id="skills"><div class="wrap">
+<h2>Skills and tools</h2>
+<div class="skills">
+<div><h3>Languages and ML</h3><ul><li>Python</li><li>Pandas</li><li>Scikit-Learn</li><li>SQL</li><li>C (MPI, OpenMP)</li></ul></div>
+<div><h3>AI and data science</h3><ul><li>Machine learning</li><li>Large language models</li><li>Exploratory data analysis</li><li>Statistical analysis</li><li>Decision support systems</li></ul></div>
+<div><h3>Analytics and BI</h3><ul><li>Power BI</li><li>Advanced Excel</li><li>Power Query</li><li>Zoho Analytics</li><li>Data visualisation</li></ul></div>
+<div><h3>Business</h3><ul><li>Requirements (BRD/FRD)</li><li>Gap analysis</li><li>Process mapping</li><li>Stakeholder management</li></ul></div>
+</div>
+</div></section>
+
+<style>
+#experience{background:var(--deep)}
+.tl{display:grid;gap:0;border-left:2px solid var(--line);margin-left:6px}
+.tl article{position:relative;padding:0 0 32px 28px}
+.tl article::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--sky)}
+.tl article.now::before{border-color:var(--pink);background:var(--pink)}
+.tl .when{font-size:14px;color:var(--sky);white-space:nowrap}
+.tl h3{font-size:20px;margin:2px 0 2px;font-weight:600}
+.tl .where{color:var(--soft);margin:0 0 8px}
+.tl ul{margin:0;padding-left:18px;color:var(--soft)}
+.tl li{margin-bottom:4px}
+</style>
+<section class="band" id="experience"><div class="wrap">
+<h2>Experience and education</h2>
+<div class="tl">
+<article class="now"><div class="when">2026 – 2028 (expected)</div><h3>M.Tech, Artificial Intelligence and Data Science</h3><p class="where">Alliance University, Bengaluru</p>
+<ul><li>Coursework: Foundation Models and LLMs, Intelligent Decision Support Systems, High Performance Computing, Applied Probability and Statistics, Internet of Things</li></ul></article>
+<article><div class="when">2024 – 2025</div><h3>Business Analyst</h3><p class="where">Black &amp; White Business Solutions · staffing and recruitment</p>
+<ul><li>Owned requirements, analysis and validation for MIS and reporting modules</li><li>Built dashboards in Excel and Zoho Analytics tracking closures, pipeline health and recruiter productivity</li><li>Ran data cleansing and quality checks, and delivered trend analysis and forecasts to leadership</li></ul></article>
+<article><div class="when">Feb – Mar 2024</div><h3>Intern</h3><p class="where">Pragmatic Embedded Solutions, Bengaluru</p></article>
+<article><div class="when">2019 – 2024</div><h3>B.E., Computer Science and Engineering</h3><p class="where">MVJ College of Engineering, Bengaluru · CGPA 8.5/10</p></article>
+</div>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.contact p{color:var(--soft);margin:0}
+.links{display:grid;gap:12px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:0 20px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:#fff;font-weight:600}
+.links a span{color:var(--sky);font-weight:400;font-size:15px;overflow-wrap:anywhere;text-align:right}
+.links a:hover,.links a:focus-visible{border-color:var(--sky)}
+footer{border-top:1px solid var(--line);padding:22px max(5vw,16px);color:var(--soft);font-size:14px}
+@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact"><div class="wrap contact">
+<div><h2>Let's talk</h2><p>I'm looking for internships in AI/ML, Data Science and Data Analytics, in Bengaluru or remote. The quickest way to reach me is LinkedIn.</p></div>
+<div class="links">
+<a href="https://www.linkedin.com/in/madhushree2001/">LinkedIn <span>in/madhushree2001</span></a>
+<a href="https://github.com/madhushreeb-ai">GitHub <span>madhushreeb-ai</span></a>
+</div>
+</div></section>
+<footer><div class="wrap">© 2026 Madhushree B · Bengaluru, India</div></footer>
+
+<script>
+{
+const net=document.getElementById('net');
+let seed=11;const rnd=()=>{seed=seed*16807%2147483647;return seed/2147483647};
+const draw=()=>{
+const W=net.clientWidth,H=net.clientHeight;if(!W||!H)return;
+seed=11;
+const cols=[{x:.06,n:14},{x:.3,n:8},{x:.52,n:6},{x:.74,n:4},{x:.93,n:1}];
+const layers=cols.map((c,i)=>Array.from({length:c.n},(_,k)=>({x:c.x*W+(i===0?(rnd()-.5)*W*.06:0),y:c.n===1?H*.45:H*(.12+.62*(k+.5)/c.n)+(i===0?(rnd()-.5)*24:0)})));
+let s='<defs><radialGradient id="g"><stop offset="0" stop-color="#ff5c8a" stop-opacity=".55"/><stop offset="1" stop-color="#ff5c8a" stop-opacity="0"/></radialGradient></defs>';
+for(let i=0;i<layers.length-1;i++)for(const a of layers[i])for(const b of layers[i+1]){if(rnd()<(i===0?.35:.6))s+=`<path d="M${a.x} ${a.y} C${(a.x+b.x)/2} ${a.y} ${(a.x+b.x)/2} ${b.y} ${b.x} ${b.y}" stroke="#8fd3ff" stroke-opacity="${(.12+rnd()*.2).toFixed(2)}" fill="none"/>`}
+const out=layers[4][0];
+s+=`<circle cx="${out.x}" cy="${out.y}" r="${Math.min(70,H*.25)}" fill="url(#g)"/>`;
+layers.forEach((L,i)=>L.forEach(p=>{const r=i===4?9:i===0?3+rnd()*2:5;s+=`<circle cx="${p.x}" cy="${p.y}" r="${r}" fill="${i===4?'#ff5c8a':i===0?'#ffffff':'#8fd3ff'}" fill-opacity="${i===0?.7:1}"/>`}));
+s+=`<circle class="pulse" r="4" fill="#ff5c8a"><animateMotion dur="5s" repeatCount="indefinite" path="M${layers[0][6].x} ${layers[0][6].y} L${layers[1][3].x} ${layers[1][3].y} L${layers[2][2].x} ${layers[2][2].y} L${layers[3][1].x} ${layers[3][1].y} L${out.x} ${out.y}"/></circle>`;
+net.innerHTML=s;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){const p=net.querySelector('.pulse');if(p)p.remove()}
+};
+const ro=new ResizeObserver(draw);ro.observe(net);draw();
+let d='';seed=5;for(let i=0;i<34;i++){const x=30+rnd()*240,y=110-((x-30)/240)*90+(rnd()-.5)*34;d+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="${rnd()<.5?'#8fd3ff':'#ffffff'}" fill-opacity=".8"/>`}
+document.getElementById('dots').innerHTML=d;
+let g='';for(let r=0;r<4;r++)for(let c=0;c<10;c++){const on=(c<5)===(r<2);g+=`<rect x="${20+c*27}" y="${8+r*27}" width="22" height="22" rx="4" fill="${on?'#8fd3ff':'#ff5c8a'}" fill-opacity="${on?.35+((r*10+c)%4)*.15:.55}"/>`}
+document.getElementById('grid').innerHTML=g;
+}
+</script>
+</body>
+</html>
